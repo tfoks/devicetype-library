@@ -5884,6 +5884,34 @@
 "device-types/Bosch/fcs-8000-vfd-i.yaml"
 ],
 [
+"bosch-flexidome-multi-7100i-4x3mp-ndm-7712-a",
+"device-types/Bosch/flexidome-multi-7100i-4x3mp-ndm-7712-a.yaml"
+],
+[
+"bosch-flexidome-multi-7100i-4x5mp-ndm-7713-a",
+"device-types/Bosch/flexidome-multi-7100i-4x5mp-ndm-7713-a.yaml"
+],
+[
+"bosch-flexidome-multi-7100i-ir-4x3mp-ndm-7712-al",
+"device-types/Bosch/flexidome-multi-7100i-ir-4x3mp-ndm-7712-al.yaml"
+],
+[
+"bosch-flexidome-multi-7100i-ir-4x5mp-ndm-7713-al",
+"device-types/Bosch/flexidome-multi-7100i-ir-4x5mp-ndm-7713-al.yaml"
+],
+[
+"bosch-flexidome-multi-plus--7100i-nmm-7703-a",
+"device-types/Bosch/flexidome-multi-plus--7100i-nmm-7703-a.yaml"
+],
+[
+"bosch-mic-7100s-4mp-30x-mic-7803s-z30b",
+"device-types/Bosch/mic-7100s-4mp-30x-mic-7803s-z30b.yaml"
+],
+[
+"bosch-mic-7100s-enhanced-4mp-30x-mic-7803s-z30br",
+"device-types/Bosch/mic-7100s-enhanced-4mp-30x-mic-7803s-z30br.yaml"
+],
+[
 "bosch-mic-7504-z12br",
 "device-types/Bosch/mic-7504-z12br.yaml"
 ],
@@ -11102,6 +11130,14 @@
 [
 "cisco-ucs-x9508",
 "device-types/Cisco/UCS-X9508.yaml"
+],
+[
+"cisco-ucs-xe130c-m8-32",
+"device-types/Cisco/UCSXE-130C-M8-32.yaml"
+],
+[
+"cisco-ucs-xe9305",
+"device-types/Cisco/UCS-XE9305.yaml"
 ],
 [
 "cisco-ucsb-5108-ac2",
@@ -45768,6 +45804,10 @@
 "device-types/MikroTik/RBD53GR-5HacD2HnD&R11e-LTE6.yaml"
 ],
 [
+"mikrotik-hap-ax-lite",
+"device-types/MikroTik/L41G-2axD.yaml"
+],
+[
 "mikrotik-hap-ax-lite-lte6",
 "device-types/MikroTik/L41G-2axD&FG621-EA.yaml"
 ],
@@ -45798,6 +45838,10 @@
 [
 "mikrotik-k-79",
 "device-types/MikroTik/K-79.yaml"
+],
+[
+"mikrotik-l009uigs-2haxd-in",
+"device-types/MikroTik/L009UiGS-2HaxD-IN.yaml"
 ],
 [
 "mikrotik-l009uigs-rm",
@@ -47034,6 +47078,22 @@
 [
 "nexconec-ngxpp01",
 "device-types/Nexconec/NGXPP01.yaml"
+],
+[
+"nexthop-ai-nh-4010-f",
+"device-types/Nexthop AI/NH-4010-F.yaml"
+],
+[
+"nexthop-ai-nh-4020-f",
+"device-types/Nexthop AI/NH-4020-F.yaml"
+],
+[
+"nexthop-ai-nh-4220-f",
+"device-types/Nexthop AI/NH-4220-F.yaml"
+],
+[
+"nexthop-ai-nh-5010-f",
+"device-types/Nexthop AI/NH-5010-F.yaml"
 ],
 [
 "niagara-packet-broker-4248-6c",
