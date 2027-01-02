@@ -26848,6 +26848,10 @@
 "device-types/DITS Vision/dvc-s05-wf5d-pm.yaml"
 ],
 [
+"draytek-vigor167",
+"device-types/Draytek/Vigor167.yaml"
+],
+[
 "draytek-vigor2860",
 "device-types/Draytek/Vigor2860.yaml"
 ],
@@ -31534,6 +31538,10 @@
 [
 "fs-s5850-48s2q4c",
 "device-types/FS/S5850-48S2Q4C.yaml"
+],
+[
+"fs-s5850c-12xms2c",
+"device-types/FS/S5850C-12XMS2C.yaml"
 ],
 [
 "fs-s5860-20sq",
@@ -66094,6 +66102,14 @@
 [
 "supermicro-as-2015a-tr",
 "device-types/Supermicro/AS-2015A-TR.yaml"
+],
+[
+"supermicro-as-2115gt-hntr",
+"device-types/Supermicro/AS-2115GT-HNTR.yaml"
+],
+[
+"supermicro-as-2115gt-hntr-chassis",
+"device-types/Supermicro/AS-2115GT-HNTR-CHASSIS.yaml"
 ],
 [
 "supermicro-as-2115hs-tnr",
